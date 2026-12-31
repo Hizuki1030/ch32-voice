@@ -1,0 +1,3 @@
+# UIAPduino Pro Micro CH32V003: b803 = 書き込み待ち、d003 = このリポジトリの検出プログラム
+KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="1209", ATTRS{idProduct}=="b803", GROUP="plugdev", MODE="0660"
+KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="1209", ATTRS{idProduct}=="d003", GROUP="plugdev", MODE="0660"
